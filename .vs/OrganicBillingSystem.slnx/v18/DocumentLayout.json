@@ -1,0 +1,856 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|d:\\vs2025\\organicproduct\\organicbillingsystem\\organicbillingsystem\\billform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\billform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\billform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\billform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\holdbillsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\holdbillsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\holdbillsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\holdbillsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\lowstockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\lowstockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\lowstockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\lowstockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\reminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\reminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\billform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\billform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\sharebillform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\sharebillform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\sharebillform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\sharebillform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\productform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\productform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\deliveryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\deliveryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\deliveryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\deliveryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\credentials\\client_secret.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\credentials\\client_secret.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|OrganicBillingSystem||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\sample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\sample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\forgotpasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\forgotpasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\deliveryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\deliveryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\userform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\userform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\userform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\userform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\forgotpasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\forgotpasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\changepasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\changepasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\changepasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\changepasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\securityhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\securityhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\refundform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\refundform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\refundform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\refundform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\subscriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\subscriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\paymentformnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\paymentformnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\paymentformnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\paymentformnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\productform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\productform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\subscriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\subscriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\staffdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\staffdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\holdbillsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\holdbillsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\subscriptionreminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\subscriptionreminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\googledrivehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\googledrivehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\organicbillingsystem\\staffdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{80318D84-23A0-4473-9437-0657A27ECB54}|OrganicBillingSystem\\OrganicBillingSystem.csproj|solutionrelative:organicbillingsystem\\staffdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\bin\\Debug\\OrganicBillingSystem.exe||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OrganicBillingSystem\\bin\\Debug\\OrganicBillingSystem.exe||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 165,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 52,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "OrganicBillingSystem.exe",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\bin\\Debug\\OrganicBillingSystem.exe",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\bin\\Debug\\OrganicBillingSystem.exe",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\bin\\Debug\\OrganicBillingSystem.exe",
+              "RelativeToolTip": "OrganicBillingSystem\\bin\\Debug\\OrganicBillingSystem.exe",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000165|",
+              "WhenOpened": "2026-02-25T10:14:33.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BillForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\BillForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\BillForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\BillForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\BillForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T10:31:44.572Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HoldBillsForm.Designer.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\HoldBillsForm.Designer.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\HoldBillsForm.Designer.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\HoldBillsForm.Designer.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\HoldBillsForm.Designer.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAASwEIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T09:42:49.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReminderService.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ReminderService.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\ReminderService.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ReminderService.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\ReminderService.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAuwBAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:56:05.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "client_secret.json",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\Credentials\\client_secret.json",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\Credentials\\client_secret.json",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\Credentials\\client_secret.json",
+              "RelativeToolTip": "OrganicBillingSystem\\Credentials\\client_secret.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-25T10:14:01.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DB.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\DB.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\DB.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\DB.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\DB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:13:32.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\packages.config",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\packages.config",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\packages.config",
+              "RelativeToolTip": "OrganicBillingSystem\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-25T10:12:29.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrganicBillingSystem",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\OrganicBillingSystem.csproj",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\OrganicBillingSystem.csproj",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\OrganicBillingSystem.csproj",
+              "RelativeToolTip": "OrganicBillingSystem\\OrganicBillingSystem.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-25T10:12:10.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "sample.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\sample.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\sample.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\sample.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\sample.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:10:56.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\UserForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\UserForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\UserForm.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\UserForm.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T12:22:03.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\AdminDashboard.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\AdminDashboard.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\AdminDashboard.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAUwH4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T12:24:27.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\AdminDashboard.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T12:24:25.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\UserForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\UserForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\UserForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\UserForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T12:13:11.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\Program.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\Program.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\Program.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T12:55:56.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UserForm.Designer.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\UserForm.Designer.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\UserForm.Designer.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\UserForm.Designer.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\UserForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T12:11:51.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserForm.resx",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\UserForm.resx",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\UserForm.resx",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\UserForm.resx",
+              "RelativeToolTip": "OrganicBillingSystem\\UserForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-24T12:11:51.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BillForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\BillForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\BillForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\BillForm.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\BillForm.cs",
+              "ViewState": "AgIAAG4GAAAAAAAAAAAAwNQGAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T11:02:57.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ChangePasswordForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ChangePasswordForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\ChangePasswordForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ChangePasswordForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\ChangePasswordForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T10:58:19.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ChangePasswordForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ChangePasswordForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\ChangePasswordForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ChangePasswordForm.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\ChangePasswordForm.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAEwIgAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T11:03:56.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "RefundForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\RefundForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\RefundForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\RefundForm.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\RefundForm.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwCoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T10:56:32.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RefundForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\RefundForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\RefundForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\RefundForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\RefundForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T10:54:37.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LowStockForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\LowStockForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\LowStockForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\LowStockForm.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\LowStockForm.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAiwDYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T10:46:51.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LowStockForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\LowStockForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\LowStockForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\LowStockForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\LowStockForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T10:46:45.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ReportsForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\ReportsForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ReportsForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\ReportsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T09:58:53.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "PaymentFormNew.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\PaymentFormNew.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\PaymentFormNew.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\PaymentFormNew.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\PaymentFormNew.cs",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAmwPUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T09:52:52.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "PaymentFormNew.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\PaymentFormNew.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\PaymentFormNew.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\PaymentFormNew.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\PaymentFormNew.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T09:42:22.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ForgotPasswordForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ForgotPasswordForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\ForgotPasswordForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ForgotPasswordForm.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\ForgotPasswordForm.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAIAwwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:23:54.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\LoginForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\LoginForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\LoginForm.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\LoginForm.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAADwv9wAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T11:02:58.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SecurityHelper.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\SecurityHelper.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\SecurityHelper.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\SecurityHelper.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\SecurityHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T11:29:16.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RegisterForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\RegisterForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\RegisterForm.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\RegisterForm.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAcwJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T11:21:34.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RegisterForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\RegisterForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\RegisterForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\RegisterForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T11:21:31.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ShareBillForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ShareBillForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\ShareBillForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ShareBillForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\ShareBillForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T10:31:07.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DeliveryForm.Designer.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\DeliveryForm.Designer.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\DeliveryForm.Designer.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\DeliveryForm.Designer.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\DeliveryForm.Designer.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwIUCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T06:35:11.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DeliveryForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\DeliveryForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\DeliveryForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\DeliveryForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\DeliveryForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T07:53:16.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DeliveryForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\DeliveryForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\DeliveryForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\DeliveryForm.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\DeliveryForm.cs",
+              "ViewState": "AgIAAJoCAAAAAAAAAIA3wJwCAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T07:53:30.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\Inventory.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\Inventory.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\Inventory.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\Inventory.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAnwIUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T12:52:27.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Inventory.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\Inventory.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\Inventory.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\Inventory.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\Inventory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T12:52:24.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BillForm.Designer.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\BillForm.Designer.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\BillForm.Designer.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\BillForm.Designer.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\BillForm.Designer.cs",
+              "ViewState": "AgIAAIACAAAAAAAAAAASwIkCAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T09:07:14.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ProductForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\ProductForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ProductForm.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\ProductForm.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAcwOUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T07:45:29.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ProductForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\ProductForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ProductForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\ProductForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T07:45:27.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\LoginForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\LoginForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\LoginForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T11:02:55.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ForgotPasswordForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ForgotPasswordForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\ForgotPasswordForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ForgotPasswordForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\ForgotPasswordForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T21:24:13.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "SubscriptionReminderService.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\SubscriptionReminderService.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\SubscriptionReminderService.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\SubscriptionReminderService.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\SubscriptionReminderService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T12:55:21.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "SubscriptionForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\SubscriptionForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\SubscriptionForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\SubscriptionForm.cs*",
+              "RelativeToolTip": "OrganicBillingSystem\\SubscriptionForm.cs*",
+              "ViewState": "AgIAALUAAAAAAAAAAAAcwM8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T07:26:30.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SubscriptionForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\SubscriptionForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\SubscriptionForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\SubscriptionForm.cs [Design]*",
+              "RelativeToolTip": "OrganicBillingSystem\\SubscriptionForm.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T07:14:15.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ShareBillForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ShareBillForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\ShareBillForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\ShareBillForm.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\ShareBillForm.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAwwBIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:36:01.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "StaffDashboard.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\StaffDashboard.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\StaffDashboard.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\StaffDashboard.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\StaffDashboard.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAqwHAAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T12:45:11.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "StaffDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\StaffDashboard.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\StaffDashboard.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\StaffDashboard.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\StaffDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T12:41:45.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HoldBillsForm.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\HoldBillsForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\HoldBillsForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\HoldBillsForm.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\HoldBillsForm.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAASwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T07:17:15.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "HoldBillsForm.cs [Design]",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\HoldBillsForm.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\HoldBillsForm.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\HoldBillsForm.cs [Design]",
+              "RelativeToolTip": "OrganicBillingSystem\\HoldBillsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T07:17:08.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\App.config",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\App.config",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\App.config",
+              "RelativeToolTip": "OrganicBillingSystem\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-06T10:31:41.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "GoogleDriveHelper.cs",
+              "DocumentMoniker": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\GoogleDriveHelper.cs",
+              "RelativeDocumentMoniker": "OrganicBillingSystem\\GoogleDriveHelper.cs",
+              "ToolTip": "D:\\vs2025\\OrganicProduct\\OrganicBillingSystem\\OrganicBillingSystem\\GoogleDriveHelper.cs",
+              "RelativeToolTip": "OrganicBillingSystem\\GoogleDriveHelper.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwE4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T10:21:16.728Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
